@@ -1,9 +1,6 @@
 <?php
 function formatDuration($weeks) {
-    if ($weeks == 1) {
-        return "1 week";
-    }
-    return $weeks . " weeks";
+     return $weeks . " weeks";
 }
 
 function getCoursesByLevel($courses, $level) {
